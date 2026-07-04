@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Generated video output
+output/
+tmp/
+temp/
+
+# Environment (contains API keys)
+.env
+.env.local
+.env.*.local
+.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+_test.*
+
+# Assets (BGM etc — user-managed)
+assets/
+
+# Debug logs
+*.log
+npm-debug.log*
+
+text/
+*.txt
+*.pdf
